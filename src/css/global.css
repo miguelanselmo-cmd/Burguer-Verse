@@ -97,4 +97,9 @@ body {
   align-items: center;
 }
 
-.hero__
+.hero__title{
+  font-family: var(--font-heading);
+  font-size: var(--fs-hero);
+  line-height: 1.1;
+  margin-bottom: 2rem;
+}
