@@ -87,7 +87,7 @@ body {
   background-color: transparent;
   border: 0.1rem solid var(--color-primary);
   color: var(--color-primary);
-  border-radius: 25px;
+  border-radius: var(--radius-lg);
 }
 
 .btn--outline:hover{
@@ -134,3 +134,14 @@ body {
   height: 40rem;
 }
 
+.section-header{
+  text-align: center;
+  max-width: 70rem;
+  margin: 0 auto 4rem auto;
+}
+
+.section-title{}
+
+.section-subtitle{}
+
+.section-description{}
