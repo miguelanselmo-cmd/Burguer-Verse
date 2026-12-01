@@ -147,6 +147,15 @@ body {
   margin-bottom: 0.8rem;
 }
 
-.section-subtitle{}
+.section-subtitle{
+  font-size: var(--fs-md);
+  color: var(--color-secondary);
+  font-weight: 600;
+  margin-bottom: 1.2rem;
+}
 
-.section-description{}
+.section-description{
+  color: var(--color-text-muted);
+  font-size: var(--fs-base);
+  line-height: 1.6;
+}
